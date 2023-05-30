@@ -5,9 +5,9 @@ url = "https://kauth.kakao.com/oauth/token"
 
 data = {
 "grant_type" : "authorization_code",
-"client_id" : "REMOVED",
+"client_id" : "아이디",
 "redirect_uri" : "https://example.com/oauth",
-"code" : "REMOVED"
+"code" : "코드"
 }
 
 response = requests.post(url, data=data)
